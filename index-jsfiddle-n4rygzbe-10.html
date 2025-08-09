@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ពត៌មាន Heng Leap</title>
+
+  <style>
+    body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        #info {
+            font-size: 24px;
+            color: #333;
+            cursor: pointer;
+            padding: 20px;
+            border: 2px solid #444;
+            display: inline-block;
+            border-radius: 10px;
+            transition: background-color 0.3s ease;
+        }
+        #info:hover {
+            background-color: #f0f0f0;
+        }
+  </style>
+
+  
+</head>
+<body>
+  <div id="info" onclick="showPrank()">
+        <!-- Real info about Heng Leap -->
+        ឈ្មោះ: Heng Leap(ចៅ ហេងលាភ)<br />
+        អាយុ: 17 ឆ្នាំ<br />
+        មុខរបរ: ជាសិស្ស​ថ្នាក់ទី១០នៅវិទ្យាល័យសិរីសោភ័ណ<br />
+        ទីលំនៅ: ក្រុងសិរីសោភ័ណ.ខេត្តបន្ទាយមានជ័យ, កម្ពុជា
+        Facebook : Heng Leap ( Long )
+    </div>
+
+  <script>
+    function showPrank() {
+            document.getElementById('info').innerHTML = "យើងបានហេកយកទិន្នន័យរបស់អ្នកទាំងអស់ហើយ!";
+            document.getElementById('info').style.color = 'red';
+            document.getElementById('info').style.fontWeight = 'bold';
+            document.getElementById('info').style.backgroundColor = '#ffe6e6';
+        }
+  </script>
+</body>
+</html>
